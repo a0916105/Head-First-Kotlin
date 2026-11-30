@@ -19,3 +19,6 @@
 [submodule "chapter10/Generics"]
 	path = chapter10/Generics
 	url = https://github.com/a0916105/Head-First-Kotlin.git
+[submodule "chapter04/Dogs"]
+	path = chapter04/Dogs
+	url = https://github.com/a0916105/Head-First-Kotlin.git
