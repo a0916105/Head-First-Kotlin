@@ -7,3 +7,6 @@
 [submodule "chapter06/Animals"]
 	path = chapter06/Animals
 	url = https://github.com/a0916105/Head-First-Kotlin.git
+[submodule "chapter07/Recipes"]
+	path = chapter07/Recipes
+	url = https://github.com/a0916105/Head-First-Kotlin.git
